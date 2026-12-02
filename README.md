@@ -16,3 +16,7 @@ For complete installation instructions, configuration
 details, and troubleshooting, refer to:
 
 - [Installation Guide](INSTALLATION.md)
+
+![Gitea-Dashboard](artifacts/dashboard.png)
+
+![Repository](artifacts/repo.png)
